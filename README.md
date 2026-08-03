@@ -19,31 +19,43 @@ I am an **AI Engineer & Machine Learning Developer** passionate about building s
 ### 🛠️ Technical Toolkit
 
 <details open>
-<summary><b>🧠 AI & Machine Learning</b></summary>
+<summary><b>💻 Programming & Core</b></summary>
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databases&logoColor=white" />
+</p>
+<p>
+  <b>Concepts:</b> Object-Oriented Programming (OOP) • Data Structures • Data Modeling • Database Management Systems (DBMS)
+</p>
+</details>
+
+<details open>
+<summary><b>🧠 AI & Machine Learning</b></summary>
+<p>
+  <b>Core Domains:</b> Deep Learning • Computer Vision • Natural Language Processing (NLP) • Generative AI Fundamentals
+</p>
+<p>
+  <b>Architectures & Methods:</b> Retrieval-Augmented Generation (RAG) • LLM Systems • AI Agents • Embeddings • Vector Search • Prompt Engineering • Feature Engineering • Model Evaluation & Preprocessing
+</p>
+</details>
+
+<details open>
+<summary><b>⚡ Frameworks, Libraries & APIs</b></summary>
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 <p>
-  <b>Core Concepts:</b> Computer Vision (YOLOv8) • Generative AI (LLMs & RAG) • Prompt Engineering • AI Agents • Vector Search & Embeddings • Model Evaluation
+  <b>Libraries & Frameworks:</b> YOLOv8 • Scikit-Learn • Pandas • NumPy • MCP (Model Context Protocol)
 </p>
 </details>
 
 <details open>
-<summary><b>⚡ Backend & APIs</b></summary>
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
-</details>
-
-<details open>
-<summary><b>⚙️ DevOps, Cloud & Tools</b></summary>
+<summary><b>⚙️ DevOps & Cloud Infrastructure</b></summary>
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
